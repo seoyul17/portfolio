@@ -1,0 +1,46 @@
+Initial commit
+# Please enter the commit message for your changes. Lines starting
+# with '#' will be ignored, and an empty message aborts the commit.
+#
+# On branch main
+#
+# Initial commit
+#
+# Changes to be committed:
+#	new file:   portfolio-main/css/style.css
+#	new file:   portfolio-main/images/bg.png
+#	new file:   portfolio-main/images/charL1.png
+#	new file:   portfolio-main/images/icon/ae.png
+#	new file:   portfolio-main/images/icon/ai.png
+#	new file:   portfolio-main/images/icon/blender.png
+#	new file:   portfolio-main/images/icon/figma.png
+#	new file:   portfolio-main/images/icon/id.png
+#	new file:   portfolio-main/images/icon/max.png
+#	new file:   portfolio-main/images/icon/pr.png
+#	new file:   portfolio-main/images/icon/ps.png
+#	new file:   portfolio-main/images/icon/unity.png
+#	new file:   portfolio-main/images/pdf/ad.pdf
+#	new file:   portfolio-main/images/pdf/book.pdf
+#	new file:   portfolio-main/images/pdf/memoire.pdf
+#	new file:   portfolio-main/images/pdf/news.pdf
+#	new file:   portfolio-main/images/pdf/sharks.pdf
+#	new file:   portfolio-main/images/pdf/web.pdf
+#	new file:   portfolio-main/images/posterL1.png
+#	new file:   portfolio-main/images/posterL2.png
+#	new file:   portfolio-main/images/thumbs/ad.png
+#	new file:   portfolio-main/images/thumbs/book.png
+#	new file:   portfolio-main/images/thumbs/char1.png
+#	new file:   portfolio-main/images/thumbs/memoire.png
+#	new file:   portfolio-main/images/thumbs/news.png
+#	new file:   portfolio-main/images/thumbs/poster1.png
+#	new file:   portfolio-main/images/thumbs/poster2.png
+#	new file:   portfolio-main/images/thumbs/sharks.png
+#	new file:   portfolio-main/images/thumbs/vid1.png
+#	new file:   portfolio-main/images/thumbs/web.png
+#	new file:   portfolio-main/images/vid/vid1.mp4
+#	new file:   portfolio-main/index.html
+#	new file:   portfolio-main/js/script.js
+#
+# Untracked files:
+#	c/
+#
